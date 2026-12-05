@@ -21,5 +21,6 @@ plt.title("Plot of Quadratic Functions")
 plt.xlabel("X-Axis")
 plt.ylabel("Y-Axis")
 
-
-
+plt.grid(True)
+plt.savefig("parabola.png")
+plt.show()
