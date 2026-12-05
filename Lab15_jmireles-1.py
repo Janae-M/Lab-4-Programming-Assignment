@@ -7,3 +7,6 @@ December 4th, 2026
 
 import matplotlib.pyplot as plt
 import math
+
+x = []
+y = []
