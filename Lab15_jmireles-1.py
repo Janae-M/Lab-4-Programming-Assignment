@@ -16,3 +16,10 @@ for i in range(-50, 51):
     y.append(math.pow(i, 2) - 4 * i + 3)  
 
 plt.plot(x, y, color='blue', linestyle='-', linewidth=2)
+
+plt.title("Plot of Quadratic Functions")
+plt.xlabel("X-Axis")
+plt.ylabel("Y-Axis")
+
+
+
