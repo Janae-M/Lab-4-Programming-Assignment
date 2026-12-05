@@ -10,3 +10,9 @@ import math
 
 x = []
 y = []
+
+for i in range(-50, 51):
+    x.append(i)
+    y.append(math.pow(i, 2) - 4 * i + 3)  
+
+plt.plot(x, y, color='blue', linestyle='-', linewidth=2)
